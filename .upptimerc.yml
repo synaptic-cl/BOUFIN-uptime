@@ -15,6 +15,13 @@ sites:
     url: https://finance.boufin.app/api/v1/indicators.json
 
 
+# Schedules for the generated workflows: https://upptime.js.org/docs/configuration#workflow-schedule
+# Uptime used to run every 5 min (~185 runs/day, each billed as 1 min while taking ~13 s).
+workflowSchedule:
+  uptime: "*/30 * * * *"
+  updateTemplate: "0 0 * * 0"
+  updates: "0 3 * * 0"
+
 asignees:
   - tebancl
   - hvillarroel
